@@ -1,0 +1,50 @@
+{
+  "name": "Shihao Tu",
+  "scholar_id": "uDVGV84AAAAJ",
+  "citedby": 86,
+  "publications": {
+    "uDVGV84AAAAJ:u5HHmVD_uO8C": {
+      "author_pub_id": "uDVGV84AAAAJ:u5HHmVD_uO8C",
+      "num_citations": 68,
+      "bib": {
+        "title": "Powerpm: Foundation model for power systems"
+      }
+    },
+    "uDVGV84AAAAJ:u-x6o8ySG0sC": {
+      "author_pub_id": "uDVGV84AAAAJ:u-x6o8ySG0sC",
+      "num_citations": 9,
+      "bib": {
+        "title": "DMNet: self-comparison driven model for subject-independent seizure detection"
+      }
+    },
+    "uDVGV84AAAAJ:d1gkVwhDpl0C": {
+      "author_pub_id": "uDVGV84AAAAJ:d1gkVwhDpl0C",
+      "num_citations": 7,
+      "bib": {
+        "title": "ASTNet: Asynchronous Spatio-Temporal Network for Large-Scale Chemical Sensor Forecasting"
+      }
+    },
+    "uDVGV84AAAAJ:2osOgNQ5qMEC": {
+      "author_pub_id": "uDVGV84AAAAJ:2osOgNQ5qMEC",
+      "num_citations": 1,
+      "bib": {
+        "title": "Unified spatio-temporal tokens are bases for generalizable traffic forecasting"
+      }
+    },
+    "uDVGV84AAAAJ:UeHWp8X0CEIC": {
+      "author_pub_id": "uDVGV84AAAAJ:UeHWp8X0CEIC",
+      "num_citations": 1,
+      "bib": {
+        "title": "Can Time-Series Foundation Models Serve as Simulators for Process Control?"
+      }
+    },
+    "uDVGV84AAAAJ:qjMakFHDy7sC": {
+      "author_pub_id": "uDVGV84AAAAJ:qjMakFHDy7sC",
+      "num_citations": 0,
+      "bib": {
+        "title": "DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting"
+      }
+    }
+  },
+  "updated": "2027-01-02T15:12:06.643373+00:00"
+}
